@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 笔记列表选项菜单：新建、搜索、排序、分类查看、粘贴 -->
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- 新建笔记 -->
+    <item
+        android:id="@+id/menu_add"
+        android:icon="@drawable/ic_menu_compose"
+        android:title="@string/menu_add"
+        android:alphabeticShortcut='a'
+        android:showAsAction="always" />
+
+    <!-- 笔记查询（基本要求2）：按标题或内容关键字搜索 -->
+    <item
+        android:id="@+id/menu_search"
+        android:icon="@drawable/ic_menu_search"
+        android:title="@string/menu_search"
+        android:queryHint="@string/search_hint"
+        android:showAsAction="always|collapseActionView"
+        android:actionViewClass="android.widget.SearchView" />
+
+    <!-- 笔记排序（附加功能） -->
+    <item
+        android:id="@+id/menu_sort"
+        android:title="@string/menu_sort">
+        <menu>
+            <item
+                android:id="@+id/sort_modified"
+                android:title="@string/sort_modified" />
+            <item
+                android:id="@+id/sort_created"
+                android:title="@string/sort_created" />
+            <item
+                android:id="@+id/sort_title"
+                android:title="@string/sort_title" />
+        </menu>
+    </item>
+
+    <!-- 笔记分类筛选（附加功能） -->
+    <item
+        android:id="@+id/menu_category"
+        android:title="@string/menu_category" />
+
+    <!-- 粘贴剪贴板内容为笔记 -->
+    <item
+        android:id="@+id/menu_paste"
+        android:icon="@drawable/ic_menu_compose"
+        android:title="@string/menu_paste"
+        android:alphabeticShortcut='p' />
+</menu>

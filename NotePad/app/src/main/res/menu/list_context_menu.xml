@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 列表长按上下文菜单：打开、编辑标题、设置分类、导出、复制、删除 -->
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/context_open"
+        android:title="@string/menu_open" />
+    <item
+        android:id="@+id/context_copy"
+        android:title="@string/menu_copy" />
+    <item
+        android:id="@+id/context_set_category"
+        android:title="@string/menu_set_category" />
+    <item
+        android:id="@+id/context_export"
+        android:title="@string/menu_export" />
+    <item
+        android:id="@+id/context_delete"
+        android:title="@string/menu_delete" />
+</menu>
